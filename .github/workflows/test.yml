@@ -18,10 +18,14 @@ jobs:
           - 'latest'
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v3
       - uses: Raku/setup-raku@v1
         with:
           raku-version: ${{ matrix.raku-version }}
+      - name: Install libgsl-dev
+        run: |
+          sudo apt update
+          sudo apt install libgsl0-dev
       - name: Install Dependencies
         run: |
           zef install --/test --deps-only .
