@@ -1,4 +1,4 @@
-[![Actions Status](https://github.com/frithnanth/raku-Math-Libgsl-Complex/workflows/test/badge.svg)](https://github.com/frithnanth/raku-Math-Libgsl-Complex/actions)
+[![test](https://github.com/frithnanth/raku-Math-Libgsl-Complex/actions/workflows/test.yml/badge.svg)](https://github.com/frithnanth/raku-Math-Libgsl-Complex/actions/workflows/test.yml)
 
 NAME
 ====
