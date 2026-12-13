@@ -2,6 +2,7 @@ SRC=src
 
 ifeq ($(shell uname -s), Darwin)
 	MAC := 1
+endif
 
 all : %gslhelper%
 
