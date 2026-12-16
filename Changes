@@ -2,6 +2,9 @@ Revision history for Math-Libgsl-Complex
 
 {{$NEXT}}
 
+0.0.6  2026-12-16T11:16:32Z
+    - Add support for MacOS
+
 0.0.5  2024-02-05T11:24:41Z
     - Drop the obsolete .absolute call :-)
 
